@@ -40,7 +40,7 @@ Code Link: https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Source
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Documentation/IfNoRecordsFound.png)
 
-9) If valid inputs are given,
+9) If valid inputs are given it will display weather details with Temperature, Pressure, Humidity, Wind etc..
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Documentation/ValidInput.PNG)
 
