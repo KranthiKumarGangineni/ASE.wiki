@@ -8,11 +8,11 @@ input fields. We will be using wunderground API for this implementation.
 
 1) A html file with two input text fields are created using below code.
 
-!()[https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Documentation/StateCodeCityTextBox.PNG]
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Documentation/StateCodeCityTextBox.PNG)
 
 2) The above change in addition to some tags, css will look like below.
 
-!()[https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Documentation/MainWeatherUI.PNG]
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Documentation/MainWeatherUI.PNG)
 
 3) Cascading Style Sheets (CSS) are used like below which have many styling attributes like background color, height, width etc..
 
