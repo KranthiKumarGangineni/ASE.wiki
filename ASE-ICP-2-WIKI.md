@@ -6,6 +6,8 @@ Class Id: 6, Lab Id: 2-1
 This ICP-2 is having Implementation of a html page which will get Weather details based on City and State Code passed as
 input fields. We will be using wunderground API for this implementation.
 
+Code Link: https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Source/weather.html
+
 1) A html file with two input text fields are created using below code.
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Documentation/StateCodeCityTextBox.PNG)
@@ -42,3 +44,10 @@ input fields. We will be using wunderground API for this implementation.
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-2/Documentation/ValidInput.PNG)
 
+
+GitHub Link:https://github.com/KranthiKumarGangineni/ASE/tree/master/ASE-2
+
+Wiki Link:https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-2-WIKI
+Technical Partner Wiki Link: https://github.com/Yuvesh95/ICP-2/wiki
+
+References: API Wunderground, W3Schools
