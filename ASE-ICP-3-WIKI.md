@@ -16,65 +16,66 @@ Class Id : 6
 
 **3) Source code is in below link, which is a mashup application using both edamam api to get Nutrition detail and use the text from this API to pass into Watson API which will give output as a speech.**
 
+
 https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Source/edamam.html
 
 
 Respective comments are given in the source code for a better understanding.
 
 
-4) UI (User Interface) will look like below.
+**## 4) UI (User Interface) will look like below.**
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/Nutrition_UI.PNG)
 
-5) Validations are done like below,
-a) If Ingredient textbox is empty, a error will be thrown.
+_**5) Validations are done like below,**_
 
-Code Snippet:
+**_a) If Ingredient textbox is empty, a error will be thrown._**
+
+**Code Snippet:**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/ingredientempty.PNG)
 
-Error:
+**Error:**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/ingredientemptyerror.PNG)
 
-b) If no nutrition details are present, a error will be thrown.
+**_b) If no nutrition details are present, a error will be thrown._**
 
-Code Snippet: 
+**Code Snippet:** 
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/nutritionEmptyError.PNG)
 
-Error:
+**Error:**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/NutritionDetailsEmpty.PNG)
 
-c) If details are present, then data will be shown in a table format like below which will pass the text to Edamam API
-URL and get the data as JSON.
+**_c) If details are present, then data will be shown in a table format like below which will pass the text to Edamam API URL and get the data as JSON._**
 
-Code Snippet:
+**Code Snippet:**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/edamamTableData.PNG)
 
-Edamam JSON data:
+**Edamam JSON data:**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/EdamamJSONData.PNG)
 
-Converting JSON in code:
+**Converting JSON in code:**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/JsonDataConversion.PNG)
 
-Showing Data in a table format:
+**Showing Data in a table format:**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/Edamam_Data.PNG)
 
 
-d) The data fetched from above API will be passed to Watson API which will accept a Input variable and play the text on click of "Text to Speech" button.
+**_d) The data fetched from above API will be passed to Watson API which will accept a Input variable and play the text on click of "Text to Speech" button._**
 
-Code Snippet:
+**Code Snippet:**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/WatsonPlaySpeech.PNG)
 
-Playing Text:
+**Playing Text:**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/WatsonPlayingText.PNG)
 
