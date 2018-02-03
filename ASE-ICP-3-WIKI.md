@@ -23,7 +23,7 @@ https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Source/edamam.htm
 Respective comments are given in the source code for a better understanding.
 
 
-**## 4) UI (User Interface) will look like below.**
+**4) UI (User Interface) will look like below.**
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-3/Documentation/Nutrition_UI.PNG)
