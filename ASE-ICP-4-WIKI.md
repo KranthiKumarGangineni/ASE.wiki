@@ -198,4 +198,4 @@ GitHub Link: https://github.com/KranthiKumarGangineni/ASE/tree/master/ASE-4
 WIKI Link: https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-4-WIKI
 
 
-Technical Partner Wiki Link: 
+Technical Partner Wiki Link: https://github.com/Yuvesh95/ICP-4/wiki
