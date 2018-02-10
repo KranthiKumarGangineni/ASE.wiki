@@ -168,7 +168,7 @@ _**Relative Layout and Text View are added to the Card View:**_
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-4/Documentation/PermissionForInternet.PNG)
 
 
-**18) Once Successful Login happened, user can be able to Login and will below Screen**
+**18) Once Successful Login happened, user can be able to Login and translation screen will be like below**
 
 _**Activity Created:**_
 
