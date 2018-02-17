@@ -79,25 +79,10 @@ _d) If Location is Null,setting Accuracy and Provider Info_
 _**e) If location is Not Null**_
 
 
-`if(myLocation!=null){`
-                `// Latitude, Longitude setting in LatLng Class.`
-                `LatLng userLocation = new LatLng(myLocation.getLatitude(), myLocation.getLongitude());`
-
-                `// Creating Marker with userLocation and a Title.`
-                `MarkerOptions currentLocationMarker = new MarkerOptions()`
-                        `.position(userLocation)`
-                        `.title("User Address : Latitude : "+myLocation.getLatitude()+ " Longitude : "+myLocation.getLongitude());`
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-5/Documentation/LocationNotNull.PNG)
 
 
-                `// Always show the Marker by using Show Info Window`
-                `mMap.addMarker(currentLocationMarker).showInfoWindow();`
-                `// Zooming the Camera [Input Params: userLocation,width,height,Padding`
-                `mMap.animateCamera(CameraUpdateFactory.newLatLngZoom(userLocation, 14), 1500, null);`
-            `}`
-
-
-
-Setting "LatLang" Object using 'location' Object --> Setting Position, Title using Marker --> Adding Marker to GoogleMap --> Using showInfoWindow() to always show the Marker --> Using Animate Camera using user location, width, height and padding.
+**Setting "LatLang" Object using 'location' Object --> Setting Position, Title using Marker --> Adding Marker to GoogleMap --> Using showInfoWindow() to always show the Marker --> Using Animate Camera using user location, width, height and padding.**
 
 
 Source Code: https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-5/Source/MyMapsActivity.java
