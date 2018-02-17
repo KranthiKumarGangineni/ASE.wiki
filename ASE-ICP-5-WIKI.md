@@ -85,6 +85,13 @@ _**e) If location is Not Null**_
 **Setting "LatLang" Object using 'location' Object --> Setting Position, Title using Marker --> Adding Marker to GoogleMap --> Using showInfoWindow() to always show the Marker --> Using Animate Camera using user location, width, height and padding.**
 
 
+_f) Running on Android Mobile gave the below UI_
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-5/Documentation/RunningInMobile.jpg)
+
+
+
 Source Code: https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-5/Source/MyMapsActivity.java
 
 
