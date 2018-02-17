@@ -101,4 +101,4 @@ Github Link: https://github.com/KranthiKumarGangineni/ASE/tree/master/ASE-5
 Wiki Link: https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-5-WIKI
 
 
-Technical Partner Wiki Link: 
+Technical Partner Wiki Link: https://github.com/Yuvesh95/ICP-5/wiki
