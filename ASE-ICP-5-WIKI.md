@@ -9,7 +9,6 @@ Mail Id: kgh68@mail.umkc.edu
 Class Id : 6
 
                    _**Android Application to show a Marker on Current Location with Latitude and Longitude**_
-***
 
 **1) Given Required Permissions to 'AndroidManfiest.xml'**
 
