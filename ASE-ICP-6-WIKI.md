@@ -47,7 +47,89 @@ _**WEB:**_
 
 
 
+**5) On Click of SignIn, Validations are done like below:**
 
+First Importing Required things,
+
+ `import { Component,ViewChild } from '@angular/core';`
+
+Then, fetching the Input Field Values like below,
+
+ `@ViewChild('username') user;`
+ `@ViewChild("password") pwd;`
+
+Adding AlertController to show Alerts,
+
+`constructor(public navCtrl: NavController,public alertCtrl : AlertController)`
+
+Validations,
+
+
+ `signIn(){`
+  `if(this.user.value == 'admin' && this.pwd.value == 'admin'){`
+  `let alert = this.alertCtrl.create({`
+      `title: 'Login Succesful!',`
+      `subTitle: 'You are successfully logged in!',`
+      `buttons: ['OK']`
+    `});`
+    `alert.present();`
+  `}`
+  `else{`
+  `let alert = this.alertCtrl.create({`
+      `title: 'Login Invalid!',`
+      `subTitle: 'Invalid Login,please try with valid ones!',`
+      `buttons: ['OK']`
+    `});`
+    `alert.present();`
+  `}`
+  `}`
+
+
+So, as per above validations.. Fields cannot be Empty and they should match with values 'admin' i.e. Both Username and Password, else error will be thrown.
+
+
+**Invalid Login in Mobile:**
+***
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-6/Documentation/LoginInvalid.jpg)
+
+
+
+**Valid Login:**
+***
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-6/Documentation/ValidLogin.jpg)
+
+
+
+**6) Register UI Web**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-6/Documentation/RegisterWeb.PNG)
+
+
+**7) Validations are done like below**
+
+
+
+
+**Empty Fields,**
+***
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-6/Documentation/RegistrationEmpty.jpg)
+
+
+**Password Mismatch**
+***
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-6/Documentation/PasswordMismatch.jpg)
+
+
+**Successful Registration**
+***
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-6/Documentation/SuccessfulRegistration.jpg)
 
 
 
