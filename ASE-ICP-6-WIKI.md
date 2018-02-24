@@ -110,7 +110,34 @@ So, as per above validations.. Fields cannot be Empty and they should match with
 **7) Validations are done like below**
 
 
+`register() {`
+    `if (this.registerUser.value == '' || this.firstName.value == '' ||`
+        `this.lastName.value == '' || this.registerPassword.value == '' ||`
+        `this.registerConfirmPassword.value == '') {`
+        `let alert = this.alertCtrl.create({`
+            `title: 'Registration Unsuccessful!',`
+            `subTitle: 'Fields cannot be empty!',`
+            `buttons: ['OK']`
+        `});`
+        `alert.present();`
+    `} else if (this.registerPassword.value != this.registerConfirmPassword.value) {`
+        `let alert = this.alertCtrl.create({`
+            `title: 'Passwords mismatch!',`
+            `subTitle: 'Password and Confirm Passwords are not matched!',`
+            `buttons: ['OK']`
+        `});`
+        `alert.present();`
+    `} else {`
+        `let alert = this.alertCtrl.create({`
+            `title: 'Registration Successful!',`
+            `subTitle: 'You are successfully registered!',`
+            `buttons: ['OK']`
+        `});`
+        `alert.present();`
+    `}`
+`}`
 
+So, as per above validations.. Fields cannot be Empty and Password-Confirm Password should match, else errors will be thrown.
 
 **Empty Fields,**
 ***
