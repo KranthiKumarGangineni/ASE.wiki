@@ -109,6 +109,15 @@ So, as per above validations.. Fields cannot be Empty and they should match with
 
 **7) Validations are done like below**
 
+First, Using ViewChild to get the Fields from Register Screen,
+
+`@ViewChild('registerusername') registerUser;`
+`@ViewChild("registerfirstname") firstName;`
+`@ViewChild('registerlastname') lastName;`
+`@ViewChild("registerpassword") registerPassword;`
+`@ViewChild("registerconfirmpassword") registerConfirmPassword;`
+
+Validation:
 
 `register() {`
     `if (this.registerUser.value == '' || this.firstName.value == '' ||`
