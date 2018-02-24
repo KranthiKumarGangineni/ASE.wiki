@@ -65,24 +65,24 @@ Adding AlertController to show Alerts,
 Validations,
 
 
- `signIn(){`
-  `if(this.user.value == 'admin' && this.pwd.value == 'admin'){`
-  `let alert = this.alertCtrl.create({`
-      `title: 'Login Succesful!',`
-      `subTitle: 'You are successfully logged in!',`
-      `buttons: ['OK']`
-    `});`
-    `alert.present();`
-  `}`
-  `else{`
-  `let alert = this.alertCtrl.create({`
-      `title: 'Login Invalid!',`
-      `subTitle: 'Invalid Login,please try with valid ones!',`
-      `buttons: ['OK']`
-    `});`
-    `alert.present();`
-  `}`
-  `}`
+  `signIn(){
+  if(this.user.value == 'admin' && this.pwd.value == 'admin'){
+  let alert = this.alertCtrl.create({
+      title: 'Login Succesful!',
+      subTitle: 'You are successfully logged in!',
+      buttons: ['OK']
+    });
+    alert.present();
+  }
+  else{
+  let alert = this.alertCtrl.create({
+      title: 'Login Invalid!',
+      subTitle: 'Invalid Login,please try with valid ones!',
+      buttons: ['OK']
+    });
+    alert.present();
+  }
+  }`
 
 
 So, as per above validations.. Fields cannot be Empty and they should match with values 'admin' i.e. Both Username and Password, else error will be thrown.
