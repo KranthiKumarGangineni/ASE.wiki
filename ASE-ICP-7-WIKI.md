@@ -126,6 +126,11 @@ Then Image upload will happen to Firebase Database with the user's respective Ui
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/StoredImageFirebase.PNG)
 
 
+On Click of Logout, leading to Login Page again:
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/LogoutCode.PNG)
+
+
 **Tried to add "Facebook" auth of Firebase,**
 ***
 
