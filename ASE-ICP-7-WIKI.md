@@ -149,20 +149,26 @@ Installed Facebook Native like below,
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/FacebookInstallNative.PNG)
 
 
-Enabling Facebook Authentication in Firebase,
+We can also configure Facebook for Firebase Auth by enabling Facebook Authentication in Firebase,
 We need to give our AppId that is generated and Secret Key as well,
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/FacebookFirebaseEnable.PNG)
 
 
-Once above settings are done, we can be able to enable Facebook Authentication as well.
+Now, tried Cardova Oauth (Which will validate Facebook Details) like below code giving App Id created for this App from Facebook:
 
-
+ `$scope.facebooklogin = function(){`
+        `$cordovaOauth.facebook("567545510274178", ["email", "public_profile"], {redirect_uri: "http://localhost/callback"}).then(function(result){`
+        `console.log("Successful");`
+    `},  function(error){`
+            `alert("Error: " + error);`
+    `});   `
+    `}`
 
 But in my mobile it's going to a page like below:
 
-![]()
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/FacebookInMobileError.jpg)
 
 WIKI Link : https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-7-WIKI
 
