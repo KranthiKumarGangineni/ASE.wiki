@@ -57,3 +57,13 @@ Class Id : 6
 
 
 **7) Now, adding some validations for Login and Register screens**
+
+
+WIKI Link : https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-7-WIKI
+
+Team member WIKI : https://github.com/Yuvesh95/CS5551-ASE-Part1/wiki/ICP-7
+
+ICP link: https://github.com/KranthiKumarGangineni/ASE/tree/master/ASE-7
+
+References: https://javebratt.com/ionic-2-facebook-login/
+https://console.firebase.google.com/
