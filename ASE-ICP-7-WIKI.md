@@ -143,6 +143,9 @@ Created a App in "https://developers.facebook.com/" and added a BundleId which w
 
 `<widget id="com.ionicframework.imageapp310477" version="0.0.1" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">`
 
+Bundle Id will be value of "id" attribute given above,
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/FacebookAddIonic.PNG)
 
 Now, Installed Facebook Plugin like below:
 
