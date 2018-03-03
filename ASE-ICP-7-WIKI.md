@@ -56,8 +56,108 @@ Class Id : 6
 **6) Pulled the Source Code and added changes like above to save the details to my account**
 
 
-**7) Now, adding some validations for Login and Register screens**
+**7) Now, adding onClick Events for Login/Register**
 
+_a) Login:_
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/LoginCode.PNG)
+
+
+_b) Register_
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/RegisterCode.PNG)
+
+
+_c) Scenarios of Login/Register:_
+
+Fields empty for Login/Register:
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/FieldsEmptyError.PNG)
+
+Invalid Login Email when Registering:
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/EmailFieldError.PNG)
+
+
+Invalid password length when Registering:
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/PasswordLengthError.PNG)
+
+
+If Registering User Already exist:
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/UserAlreadyExist.PNG)
+
+
+If Login is Invalid:
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/InvalidLogin.PNG)
+
+
+Successful Login:
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/SuccessfulLogin.PNG)
+
+
+Successful Registration:
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/SuccessfulRegistration.PNG)
+
+
+Registered users using this App,
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/SavedAuthFirebase.PNG)
+
+Once, we are successfully Logged In/Registered.. UI will be like below in Ios Mobile,
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/HomeUI.jpg)
+
+
+We can click on Camera Icon and take any picture  --> Click on "Use Taken"..
+
+Then Image upload will happen to Firebase Database with the user's respective Uid.
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/StoredImageFirebase.PNG)
+
+
+**Tried to add "Facebook" auth of Firebase,**
+***
+
+Created a App in "https://developers.facebook.com/" and added a BundleId which will be in config.xml of our code like below:
+
+`<widget id="com.ionicframework.imageapp310477" version="0.0.1" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">`
+
+
+Now, Installed Facebook Plugin like below:
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/FacebookAddingPlugin.PNG)
+
+Installed Facebook Native like below,
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/FacebookInstallNative.PNG)
+
+
+Enabling Facebook Authentication in Firebase,
+We need to give our AppId that is generated and Secret Key as well,
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-7/Documentation/FacebookFirebaseEnable.PNG)
+
+
+Once above settings are done, we can be able to enable Facebook Authentication as well.
+
+
+
+But in my mobile it's going to a page like below:
+
+![]()
 
 WIKI Link : https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-7-WIKI
 
