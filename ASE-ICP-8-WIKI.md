@@ -112,3 +112,48 @@ If validation fails,
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/RecipeSearchOutput.PNG)
+
+
+**UI is constructed using Bootstrap and some inline css**
+***
+
+
+`    <div id="recipeDetails" ng-repeat="recipeDet in recipeDetails">`
+            `<div class="col-md-4" style="overflow: hidden;height: 100%">`
+                `<div class="thumbnail">`
+                    `<a href="{{recipeDet.recipe.image}}" target="_blank">`
+                        `<img src="{{recipeDet.recipe.image}}" alt="Image" style="width: 100%">`
+                    `</a>`
+                        `<div class="caption center-block">`
+                            `<p style="color: blueviolet"><strong>{{recipeDet.recipe.label}}</strong></p>`
+                        `</div>`
+                    `<label>Source of the Recipe : </label>`
+                    `<a target="_blank" href="{{recipeDet.recipe.url}}">{{recipeDet.recipe.source}}</a>`
+                    `<br/>`
+                    `<label>Ingredients :</label>`
+                    `<ul ng-repeat="ingredient in recipeDet.recipe.ingredientLines">`
+                        `<li>{{ingredient}}</li>`
+                    `</ul>`
+                `</div>`
+            `</div>`
+        `</div>`
+
+
+- Using ng-repeat we will be iterating the recipe details.
+- Fetching the JSON data and displaying Recipe Image as Thumbnail with the respective image,and name of the Recipe and Source of the Recipe and also 3 ingredients of that Recipe.
+
+
+**7) Now, building a server.js which will call the html we just now created.**
+***
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/NodeJsCode.PNG)
+
+
+- We will be importing all the required things using 'require()'.
+- We will be creating a server which will listen to port '8080'
+- As a response, first we will be reading from the URL to get the pathname, which we will be passing our html file name we created.
+- Then, we will be reading the File and display the data in UI.
+
+Running the command, `node kranthi.js` and firing the URL: localhost:8080/recipesearch.html will display the Recipe Search UI content shown above.
+
+
