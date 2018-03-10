@@ -95,3 +95,9 @@ If validation fails,
                 `}`
                 `$scope.recipeDetails = data.hits;`
                 `$("#recipes").show();`
+
+
+**If the details are empty, a error message will be shown like below**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/RecipeSearchEmptyRecipeDetails.PNG)
