@@ -51,6 +51,8 @@ https://developer.edamam.com/edamam-docs-recipe-api
     `</div>`
 
 
-- George Washington
-- John Adams
-- Thomas Jefferson
+- Using background color as 'antiquewhite'
+- A heading with text-shadow
+- A text box to which we need to enter the input text to get recipe details.
+- A button which will be used to invoke API call on click of it.
+- Using Angular Js, Bootstrap to build this UI
