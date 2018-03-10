@@ -157,3 +157,77 @@ If validation fails,
 Running the command, `node kranthi.js` and firing the URL: localhost:8080/recipesearch.html will display the Recipe Search UI content shown above.
 
 
+_**TASK2: Using Numbers API**_
+
+##                                           Numbers API
+***
+
+Numbers API is called using Node JS which will have two input parameters 'month' and 'date' and will show the importance of the date.
+
+Code:
+
+`<body>`
+  `<div  ng-controller="NamesCtrl" class="container" ng-app="numbersApp">`
+    `<h1 align="absolute" style="text-align: center; color: #1ab188">Search to know the importance of the date and month you passed!</h1>`
+	`<div class="form-group">`
+    `<label>Enter the month</label>`
+    `<input type="text" id="month" placeholder="Enter the month"/>`
+  `</div>`
+  `<div class="form-group">`
+    `<label>Enter the date&nbsp;&nbsp;&nbsp;&nbsp;</label>`
+    `<input type="text" id="date" placeholder="Enter the date"/>`
+  `</div>`
+     `<button class="btn-primary" ng-click="getNumbersInfo()" style="margin-left: 8.0em;">Get Importance of numbers</button>`
+	`<br/><br/>`
+	`<p class="error" id="fielderror" ng-bind-html="fielderrorhtml" style="color:red;margin-left: 8.0em"></p>`
+	`<p id="output" style="display:none;margin-left: 8.0em"><strong>{{output}}</strong></p>`
+`</div>`
+`</body>`
+
+
+- Two input Textboxes which will accept month as one input parameter and date as another input parameter.
+- A button, on click of this validations and fetching numbers api response will happen.
+- A hidden error paragraph tag, this will be set in JS if any of validations failed/error occured.
+- A hidden output response, which will be displayed in UI on successful output response.
+
+
+**Main UI.**
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/NumbersApiUI.PNG)
+
+
+**JS code:**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/NumbersJsCode.PNG)
+
+- Basic field validations for empty check are done and error will be thrown if any failed.
+- Checking if both the fields are of Integers using Regular Expression and throwing error if any error.
+- If response is empty, throwing error for that as well.
+- If everything is fine, output paragraph tag is shown along with the output value.
+
+**Fields empty:**
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/NumbersApiFieldsEmpty.PNG)
+
+
+**Fields are not Integers:**
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/NumbersApiInvalidNumbers.PNG)
+
+
+**Valid Output**
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/NumbersApiOutput.PNG)
+
+
+References: https://developer.edamam.com/edamam-docs-recipe-api
+
+https://www.w3schools.com/bootstrap/bootstrap_images.asp
+
+
+Wiki Link:https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-8-WIKI
+
+Source Code Link: https://github.com/KranthiKumarGangineni/ASE/tree/master/ASE-8/Source
+
+Team member2 Wiki link: 
