@@ -230,4 +230,4 @@ Wiki Link:https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-8-WIKI
 
 Source Code Link: https://github.com/KranthiKumarGangineni/ASE/tree/master/ASE-8/Source
 
-Team member2 Wiki link: 
+Team member2 Wiki link: https://github.com/Yuvesh95/ICP-8/wiki/Home
