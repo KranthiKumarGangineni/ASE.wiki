@@ -31,7 +31,7 @@ https://developer.edamam.com/edamam-docs-recipe-api
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/RecipeSearchSampleJsonResponse.PNG)
 
 
-**3) Now, Created a UI to accept an input parameter from which the API gonna output the recipe details**
+**3) Now, Created a UI to accept an input parameter from which the API will return the recipe details**
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/RecipeSearchMainUI.PNG)
