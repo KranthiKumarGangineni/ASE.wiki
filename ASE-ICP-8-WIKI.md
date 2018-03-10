@@ -97,7 +97,18 @@ If validation fails,
                 `$("#recipes").show();`
 
 
+- If data is Null/Json data 'hits' key value is null or it's length is Null error will be thrown.
+- If data is present, we will be saving the data.hits into a scope variable 'recipeDetails' which will be used in html.
+- Showing the Details using Jquery .show() method.
+
+
 **If the details are empty, a error message will be shown like below**
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/RecipeSearchEmptyRecipeDetails.PNG)
+
+
+**If details are present, In UI details will be displayed like below**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/RecipeSearchOutput.PNG)
