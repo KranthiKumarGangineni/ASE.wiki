@@ -102,13 +102,13 @@ If validation fails,
 - Showing the Details using Jquery .show() method.
 
 
-**If the details are empty, a error message will be shown like below**
+**If the output JSON details are empty, a error message will be shown like below**
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/RecipeSearchEmptyRecipeDetails.PNG)
 
 
-**If details are present, In UI details will be displayed like below**
+**If output JSON details are present, UI looks like below**
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-8/Documentation/RecipeSearchOutput.PNG)
