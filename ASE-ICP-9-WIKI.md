@@ -21,9 +21,13 @@ b) Fetch Data.
 Installed all the required moudules for Mongo DB interaction using below commands,
 
 `npm install mongodb`
+
 `npm install assert`
+
 `npm install body-parser --save`
+
 `npm install cors`
+
 `npm install express --save`
 
 
