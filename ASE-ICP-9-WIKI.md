@@ -170,3 +170,39 @@ _Connecting the Client and calling Retrieve Function:_
         `client.close();`
     `});`
 `});`
+
+
+_When the Function is called, we will have a Filter on mobileNumber with a hardcoded value:_
+
+`// Retrieving User Details by PhoneNumber`
+`var mongoRetrieveByPhoneNumber = function (db,callback) {`
+    `var dataRetrieved = db.collection('kranthi_registration_users').find({"mobileNumber":"224-279-1234"});`
+    `// Iterating the Retrieved Data`
+    `var detail=0;`
+    `dataRetrieved.each(function(err,document) {`
+        `assert.equal(err,null);`
+        `if(document != null)`
+        `{`
+            `detail = detail+1;`
+            `console.log("\nUser Detail "+detail+" for the Searched Mobile Number\n");`
+            `console.log("User Id : " + document.userId);`
+            `console.log("User First Name : " + document.firstName);`
+            `console.log("User Last Name : " + document.lastName);`
+            `console.log("User City : " + document.city);`
+        `}else{`
+            `// If no Documents are present callback()`
+            `callback();`
+        `}`
+    `});`
+`}`
+
+
+_As seen in above code, we will be having a Filter on 'mobileNumber' and the fetched records are looped and printed using console.log like below:_
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-9/Documentation/MongoRetrievedData.PNG)
+
+
+Wiki Link: https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-9-WIKI
+
+Technical Partner Link: 
