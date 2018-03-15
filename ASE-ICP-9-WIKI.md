@@ -83,9 +83,9 @@ _Added a New User for the collection:_
 
 `    assert.equal(null, err);`
 
-    `console.log("Successfully Connected to Server");`
+`    console.log("Successfully Connected to Server");`
 
-    `db.close();`
+`    db.close();`
 
 `})`
 
