@@ -80,7 +80,15 @@ _Added a New User for the collection:_
 
 `//`
 `mongoClient.connect(url, function (err,db) {`
+
     `assert.equal(null, err);`
+
     `console.log("Successfully Connected to Server");`
+
     `db.close();`
+
 `})`
+
+
+Required Modules are Imported and mongoUrl is given which we can get from our mlabs account. Using MongoClient we can be able to connect to the server.
+
