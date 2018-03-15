@@ -92,3 +92,64 @@ _Added a New User for the collection:_
 
 Required Modules are Imported and mongoUrl is given which we can get from our mlabs account. Using MongoClient we can be able to connect to the server.
 
+
+***
+**4) Inserting Data to MongoDB using NodeJS**
+***
+
+Created a JS file to Insert Data: https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-9/Source/Kranthi/MongoInsertData.js 
+
+**Below JSON is used to Insert the Data,**
+
+[{
+        "userId" : 16261473,
+        "firstName" : "Kranthi Kumar",
+        "lastName": "Gangineni",
+        "mobileNumber" : "224-279-1234",
+        "city" : "Kansas"
+    },
+        {
+            "userId" : 16261474,
+            "firstName" : "Kranthi",
+            "lastName": "Gangineni",
+            "mobileNumber" : "224-279-1235",
+            "city" : "Chicago"
+        },{
+            "userId" : 16261475,
+            "firstName" : "Kumar",
+            "lastName": "Gangineni",
+            "mobileNumber" : "224-279-1234",
+            "city" : "Texas"
+        },
+        {
+            "userId" : 16261476,
+            "firstName" : "Chaitanya",
+            "lastName": "Gangineni",
+            "mobileNumber" : "224-279-1237",
+            "city" : "Dallas"
+        },
+        {
+            "userId" : 16261477,
+            "firstName" : "Chaitanya Kumar",
+            "lastName": "Gangineni",
+            "mobileNumber" : "224-279-1234",
+            "city" : "Michigan"
+        }]
+
+
+**Code Snippet:**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-9/Documentation/InsertDocument.PNG)
+
+
+- First, we will be creating a Connection First and once connection is Successful, we will be calling the Insert Function to Insert the JSON data to Mongo DB.
+
+- Once Insert is Successful, In Command Prompt we can be able to see a Console Message like below:
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-9/Documentation/NpmInsertDataSuccessful.PNG)
+
+
+- Inserted Records in Mlab
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-9/Documentation/InsertedRecordsMongo.PNG)
