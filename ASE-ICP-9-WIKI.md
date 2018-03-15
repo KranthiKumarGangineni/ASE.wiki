@@ -81,7 +81,7 @@ _Added a New User for the collection:_
 `//`
 `mongoClient.connect(url, function (err,db) {`
 
-    `assert.equal(null, err);`
+`    assert.equal(null, err);`
 
     `console.log("Successfully Connected to Server");`
 
