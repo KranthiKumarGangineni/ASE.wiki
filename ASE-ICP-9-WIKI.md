@@ -99,7 +99,7 @@ Required Modules are Imported and mongoUrl is given which we can get from our ml
 
 Created a JS file to Insert Data: https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-9/Source/Kranthi/MongoInsertData.js 
 
-**Below JSON is used to Insert the Data,**
+**Below JSON is used to Insert the Data using 'insertMany',**
 
 [{
         "userId" : 16261473,
@@ -153,3 +153,20 @@ Created a JS file to Insert Data: https://github.com/KranthiKumarGangineni/ASE/b
 - Inserted Records in Mlab
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-9/Documentation/InsertedRecordsMongo.PNG)
+
+
+***
+**5) Retrieving Data based on mobileNumber**
+***
+
+
+_Connecting the Client and calling Retrieve Function:_
+
+`mongoClient.connect(url, function(err, client) {`
+    `assert.equal(null, err);`
+    `// Sending Database Name to the Get Functions.`
+    `var database = client.db('kranthi_db')`
+    `mongoRetrieveByPhoneNumber(database, function() {`
+        `client.close();`
+    `});`
+`});`
