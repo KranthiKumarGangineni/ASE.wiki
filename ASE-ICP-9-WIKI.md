@@ -205,4 +205,4 @@ _As seen in above code, we will be having a Filter on 'mobileNumber' and the fet
 
 Wiki Link: https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-9-WIKI
 
-Technical Partner Link: 
+Technical Partner Link: https://github.com/Yuvesh95/CS5551-ASE-Part1/wiki/ICP-9
