@@ -109,6 +109,6 @@ References: https://developer.edamam.com/edamam-docs-recipe-api
 
 Wiki Link: https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-10-WIKI
 
-Source Code Link: https://github.com/KranthiKumarGangineni/ASE/tree/master/ICP-10/source
+Source Code Link: https://github.com/KranthiKumarGangineni/ASE/tree/master/ASE-10/Source
 
 Team member2 Wiki link: https://github.com/Yuvesh95/CS5551-ASE-Part1/wiki/ICP-10
