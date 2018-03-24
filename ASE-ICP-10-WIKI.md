@@ -69,12 +69,12 @@ _Third, Pushing to Upstream_
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/SuccesfulHerokuDeployed.PNG)
 
 
-**Once Build is Successful, Heroku Web User Profile Apps will be like below**
+**Once Build is Successful, Heroku Web User Profile's Personal App will be like below**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/DeployedInHeroku.PNG)
 
 
-**On 'Open in app' click in Heroku**
+**Once we open the App,& On 'Open in app' click in Heroku below UI will be displayed**
 
 ![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/OnOpenInAppClickHeroku.PNG)
 
