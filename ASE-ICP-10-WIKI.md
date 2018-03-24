@@ -10,42 +10,101 @@ Class Id : 6
 
 Team-2 project: Smart Shopping
 
-TASK: Using Heroku deploying App
-
-**Edamam Recipe API Used**
-
-**1. Initialising the heroku**
-
-![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ICP-10/documentation/init%20and%20add.PNG)
-
-**2. login to Herko**
-
-![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ICP-10/documentation/login.PNG)
-
-**3.Create Heroku**
-
-![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ICP-10/documentation/commmiting%20and%20creating.PNG)
-
-**4. Opening app in local web**
-
-![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ICP-10/documentation/RecipeSearchMainUI.PNG)
+TASK: Using Heroku deploying App related to project
 
 
-**5. Empty field** 
+**For this ICP, downloaded Heroku and ran the below set of commands**
 
-![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ICP-10/documentation/RecipeSearchEmptyField.PNG)
-
-**6. Output view of Local web**
-
-![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ICP-10/documentation/RecipeSearchEmptyField.PNG)
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/HerokuCommands.PNG)
 
 
+**Once above commands are ran, now it's time to make changes to deploy app to Heroku**
+
+_First, Installing 'express':_
+
+
+`npm install express --save`
+
+
+_Second,Creating a ProcFile which will call the JS file like below_
+
+`web: node kranthi.js`
+
+
+_Third,creating a package.json which will have a 'start'key like below_
+
+`"scripts": {
+    "start": "node kranthi.js"
+  }`
+
+
+**Deploying the Application we created for Our Project to Heroku now**
+
+
+_First, Logging In_
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/HerokuLoginCommand.PNG)
+
+
+_Second, using below commands in order to create a Repo for the application_
+
+
+`git init
+git add .
+git commit -am "ICP10"
+heroku create`
+
+_By using Heroku create it will create a Git URL where we can use it and push it to upstream_
+
+_NOTE: For Heroku Free version can have only 5 app's to push, If we want more we need to delete existing ones_
+
+
+_Third, Pushing to Upstream_
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/SuccesfulHerokuDeployed.PNG)
+
+
+**Once Build is Successful, Heroku Web User Profile Apps will be like below**
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/DeployedInHeroku.PNG)
+
+
+**On 'Open in app' click in Heroku**
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/OnOpenInAppClickHeroku.PNG)
+
+
+**Empty Text & On click of 'Show Recipe Details' button**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/HerokuTextEmpty.PNG)
+
+
+**On click of 'Show Recipe Details' button and no recipe records found**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/HerokuNoRecipeError.PNG)
+
+
+**If a valid Input is given**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE/blob/master/ASE-10/Documentation/HerokuProjectAPI.PNG)
+
+
+**We can be able to run in local also using the below command**
+
+
+`heroku local web`
+
+& using the URL --> "localhost:5000"
+we can get the same outputs as shown above.
 
 References: https://developer.edamam.com/edamam-docs-recipe-api
 
-https://www.w3schools.com/bootstrap/bootstrap_images.asp
-
-Wiki Link:https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-10-WIKI
+Wiki Link: https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-10-WIKI
 
 Source Code Link: https://github.com/KranthiKumarGangineni/ASE/tree/master/ICP-10/source
 
