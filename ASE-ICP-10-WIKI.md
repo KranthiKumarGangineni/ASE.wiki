@@ -45,7 +45,7 @@ References: https://developer.edamam.com/edamam-docs-recipe-api
 
 https://www.w3schools.com/bootstrap/bootstrap_images.asp
 
-Wiki Link:https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-8-WIKI
+Wiki Link:https://github.com/KranthiKumarGangineni/ASE/wiki/ASE-ICP-10-WIKI
 
 Source Code Link: https://github.com/KranthiKumarGangineni/ASE/tree/master/ICP-10/source
 
