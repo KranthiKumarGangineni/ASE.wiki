@@ -51,8 +51,11 @@ _Second, using below commands in order to create a Repo for the application_
 
 
 `git init
+
 git add .
+
 git commit -am "ICP10"
+
 heroku create`
 
 _By using Heroku create it will create a Git URL where we can use it and push it to upstream_
